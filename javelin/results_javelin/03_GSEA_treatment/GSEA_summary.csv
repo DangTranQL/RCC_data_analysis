@@ -1,0 +1,5 @@
+"ranking","collection","n_tested","n_FDR05","n_FDR05_pos","n_FDR05_neg"
+"Sun_vs_AveAxi","HALLMARK",47,28,26,2
+"Sun_vs_AveAxi","JAVELIN_S15",53,37,27,10
+"Sun_vs_AveAxi","GO_BP",5197,1251,1118,133
+"Sun_vs_AveAxi","KEGG",350,148,119,29

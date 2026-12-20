@@ -1,0 +1,12 @@
+check,value
+rows,537
+duplicated patient rows,0
+dead,177
+alive,360
+dead with missing days_to_death,0
+dead with follow-up > death (inconsistent),0
+"alive with follow-up <= 0 (no information, excluded)",2
+dead at day 0 (kept),2
+median age (years),61.1
+stage missing,3
+grade missing/GX,8

@@ -1,0 +1,4 @@
+model,n_samples,genes_tested,FDR05,FDR05_absLFC1_higher_in_Normal,FDR05_absLFC1_higher_in_Tumor,cor_logFC_with_primary,intra_patient_correlation
+PRIMARY patient-blocked (all samples),605,16833,13709,2501,2547,1,0.0620653156420862
+unblocked (all samples),605,16833,13715,2505,2583,0.999925879204691,
+paired (72 pairs),144,16833,13125,2411,2293,0.97831944844233,

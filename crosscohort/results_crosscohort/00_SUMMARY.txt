@@ -1,0 +1,80 @@
+CROSS-COHORT SUMMARY
+Combined z uses 5 independent groups; CheckMate endpoint = PFS
+
+Hallmarks with combined FDR < 0.05 (positive z = higher score -> worse outcome):
+                           pathway combined_z combined_FDR
+                    MYC_TARGETS_V2       6.62     1.82e-09
+                       E2F_TARGETS       5.29     2.03e-06
+                    G2M_CHECKPOINT       5.24     2.03e-06
+                        DNA_REPAIR       5.11     3.27e-06
+         UNFOLDED_PROTEIN_RESPONSE       4.21     1.86e-04
+                    MYC_TARGETS_V1       4.13     2.28e-04
+                  MTORC1_SIGNALING       3.78     8.79e-04
+                   MITOTIC_SPINDLE       3.17     6.49e-03
+                        GLYCOLYSIS       3.16     6.49e-03
+ EPITHELIAL_MESENCHYMAL_TRANSITION       2.93     1.21e-02
+                    UV_RESPONSE_UP       2.93     1.21e-02
+                           HYPOXIA       2.44     4.32e-02
+                 KRAS_SIGNALING_UP      -2.40     4.52e-02
+                        PEROXISOME      -2.61     2.84e-02
+             XENOBIOTIC_METABOLISM      -2.68     2.47e-02
+                   HEME_METABOLISM      -3.70     1.09e-03
+               PANCREAS_BETA_CELLS      -4.33     1.26e-04
+              BILE_ACID_METABOLISM      -5.86     1.16e-07
+ same_direction_all_groups n_groups_p05_same_direction
+                      TRUE                           4
+                      TRUE                           3
+                      TRUE                           2
+                      TRUE                           2
+                     FALSE                           2
+                     FALSE                           2
+                     FALSE                           2
+                     FALSE                           1
+                     FALSE                           3
+                     FALSE                           2
+                     FALSE                           1
+                     FALSE                           1
+                     FALSE                           2
+                     FALSE                           2
+                     FALSE                           1
+                     FALSE                           1
+                     FALSE                           1
+                      TRUE                           2
+
+                                                          metric
+                                   genes present in all analyses
+       genes with the same direction in all 5 independent groups
+                       expected by chance (2 / 2^groups x genes)
+                                  genes with combined FDR < 0.05
+ genes with combined FDR < 0.05 AND same direction in all groups
+ value
+ 12409
+  2219
+   776
+  4253
+  1826
+
+Top predictive Hallmarks (interaction, combined JAVELIN + CheckMate PFS):
+                    pathway z_JAV_PFS z_CM_PFS z_CM_OS
+      INFLAMMATORY_RESPONSE      2.81     2.66 -0.8230
+    IL6_JAK_STAT3_SIGNALING      2.56     2.46 -0.4596
+                  APOPTOSIS      2.28     2.54 -0.3509
+  INTERFERON_GAMMA_RESPONSE      2.74     2.03 -0.9196
+    TNFA_SIGNALING_VIA_NFKB      1.92     2.71  0.0824
+        IL2_STAT5_SIGNALING      2.09     2.52  0.0272
+        ALLOGRAFT_REJECTION      2.56     1.83 -1.1242
+                 COMPLEMENT      2.14     2.13 -1.0745
+  INTERFERON_ALPHA_RESPONSE      2.68     1.53 -0.7386
+ WNT_BETA_CATENIN_SIGNALING     -1.30    -1.68 -1.1754
+ combined_z_PFS combined_FDR_PFS
+           3.86          0.00558
+           3.55          0.00914
+           3.41          0.00914
+           3.38          0.00914
+           3.27          0.00914
+           3.26          0.00914
+           3.10          0.01374
+           3.02          0.01571
+           2.98          0.01620
+          -2.11          0.17441
+Spearman r interaction z JAVELIN PFS vs CheckMate PFS = 0.29; vs CheckMate OS = -0.64

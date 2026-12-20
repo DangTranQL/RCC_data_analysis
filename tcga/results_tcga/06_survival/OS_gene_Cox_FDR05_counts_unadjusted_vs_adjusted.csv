@@ -1,0 +1,3 @@
+model,genes_tested,FDR05,FDR05_worse_OS,FDR05_better_OS,not_converged
+unadjusted,14707,7736,3897,3839,0
+adjusted for age10 + sex + stage + grade,14707,4564,2309,2255,0

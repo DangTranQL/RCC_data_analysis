@@ -1,0 +1,5 @@
+item,value
+expression_scale,"already log2 scale (range 0.3-68.3, median 23.7) -> used as is with limma-trend"
+n_genes_total,43891
+n_genes_filtered,16568
+detection_floor,20.941

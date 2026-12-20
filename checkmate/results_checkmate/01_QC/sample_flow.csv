@@ -1,0 +1,6 @@
+step,n
+S1 patients,1006
+with RNA_ID in S4,311
+pre-treatment sample,311
+primary cohort(s),250
+complete covariates,246

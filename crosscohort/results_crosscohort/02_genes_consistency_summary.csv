@@ -1,0 +1,6 @@
+"metric","value"
+"genes present in all analyses",12409
+"genes with the same direction in all 5 independent groups",2219
+"expected by chance (2 / 2^groups x genes)",776
+"genes with combined FDR < 0.05",4253
+"genes with combined FDR < 0.05 AND same direction in all groups",1826

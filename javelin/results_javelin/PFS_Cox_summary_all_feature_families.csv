@@ -1,0 +1,13 @@
+"family","model","n_tested","n_FDR05","n_p05"
+"genes","per-arm Sunitinib",15192,3763,5562
+"genes","per-arm Avelumab_Axitinib",15192,6,1498
+"genes","interaction",15192,290,2936
+"S16_pathway_scores","per-arm Sunitinib",58,12,14
+"S16_pathway_scores","per-arm Avelumab_Axitinib",58,4,12
+"S16_pathway_scores","interaction",58,10,11
+"S14_immune_deconvolution","per-arm Sunitinib",22,1,4
+"S14_immune_deconvolution","per-arm Avelumab_Axitinib",22,0,0
+"S14_immune_deconvolution","interaction",22,0,1
+"Hallmark_GSVA","per-arm Sunitinib",50,21,24
+"Hallmark_GSVA","per-arm Avelumab_Axitinib",50,0,7
+"Hallmark_GSVA","interaction",50,0,19

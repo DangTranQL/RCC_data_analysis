@@ -1,0 +1,8 @@
+"","TCGA OS","JAVELIN Sunitinib PFS","JAVELIN Ave+Axi PFS","CheckMate Everolimus PFS","CheckMate Nivolumab PFS","CheckMate Everolimus OS","CheckMate Nivolumab OS"
+"TCGA OS",1,0.593,0.427,0.237,0.071,-0.214,0.459
+"JAVELIN Sunitinib PFS",0.593,1,0.541,0.649,0.307,0.117,0.778
+"JAVELIN Ave+Axi PFS",0.427,0.541,1,-0.113,0.393,-0.558,0.217
+"CheckMate Everolimus PFS",0.237,0.649,-0.113,1,0.223,0.618,0.73
+"CheckMate Nivolumab PFS",0.071,0.307,0.393,0.223,1,-0.146,0.419
+"CheckMate Everolimus OS",-0.214,0.117,-0.558,0.618,-0.146,1,0.361
+"CheckMate Nivolumab OS",0.459,0.778,0.217,0.73,0.419,0.361,1

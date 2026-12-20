@@ -1,0 +1,6 @@
+"metric","value"
+"genes in both interaction tables",12775
+"Spearman r of gene interaction z (JAVELIN PFS vs CheckMate PFS)",0.12
+"JAVELIN interaction genes FDR < 0.05",245
+"... same direction in CheckMate (%)",71.4
+"... same direction AND p < 0.05 in CheckMate (n)",11

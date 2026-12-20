@@ -1,0 +1,17 @@
+metric,value
+Protein-coding filter,TRUE
+Gene symbols after collapsing,19938
+Genes after filterByExpr (DE),16833
+Tumour samples (1/patient),533
+Normal samples,72
+Normals with matched tumour,72
+Intra-patient correlation (dupCor),0.062
+DE genes FDR<0.05 (primary),13709
+Clinical source,GDCquery_clinic
+OS cohort patients,520
+OS deaths,173
+Cox covariates,age10+sex+stage+grade
+Genes tested for OS,14707
+Genes FDR<0.05 unadjusted,7736
+Genes FDR<0.05 adjusted,4564
+test_mode,FALSE

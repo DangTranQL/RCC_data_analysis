@@ -1,0 +1,4 @@
+model,n_FDR_0.05,n_FDR_0.05_up_Everolimus,n_p_0.001,expected_p_0.001_by_chance,cor_t_with_adjusted
+adjusted,0,0,35,17,1
+unadjusted,0,0,31,17,0.989907380840801
+adjusted_plus_RNAbatch,0,0,46,17,0.984777826401339

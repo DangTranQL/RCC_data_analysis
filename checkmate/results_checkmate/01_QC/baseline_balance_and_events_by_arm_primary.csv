@@ -1,0 +1,14 @@
+variable,Everolimus,Nivolumab,p
+N,128,118,
+"Age, median [IQR]",64 [57-69],62 [53-69],0.321872756943725
+Female,37 (29%),26 (22%),0.243701868934257
+MSKCC favorable,48 (38%),34 (29%),0.370925692622037
+MSKCC intermediate,57 (45%),60 (51%),0.370925692622037
+MSKCC poor,23 (18%),24 (20%),0.370925692622037
+Metastasis sample,36 (28%),30 (25%),0.667475821467717
+PFS events,115,103,
+"PFS median (months, KM)",4.0,5.4,0.088268384169633
+OS events,106,82,
+"OS median (months, KM)",20.1,27.7,0.00848478754840214
+Responders (CR/PR),5,25,
+Clinical benefit CB / NCB,32 / 34,36 / 38,

@@ -1,0 +1,25 @@
+Call:
+coxph(formula = Surv(PFS_time, PFS_event) ~ arm + AGE + SEX + 
+    PDL1FL, data = clin)
+
+  n= 726, number of events= 358 
+
+                          coef exp(coef)  se(coef)      z Pr(>|z|)    
+armAvelumab_Axitinib -0.422180  0.655616  0.107270 -3.936  8.3e-05 ***
+AGE                  -0.016591  0.983546  0.005299 -3.131  0.00174 ** 
+SEXM                 -0.151934  0.859045  0.121520 -1.250  0.21120    
+PDL1FLY               0.155476  1.168214  0.117010  1.329  0.18393    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+                     exp(coef) exp(-coef) lower .95 upper .95
+armAvelumab_Axitinib    0.6556      1.525    0.5313    0.8090
+AGE                     0.9835      1.017    0.9734    0.9938
+SEXM                    0.8590      1.164    0.6770    1.0901
+PDL1FLY                 1.1682      0.856    0.9288    1.4693
+
+Concordance= 0.591  (se = 0.016 )
+Likelihood ratio test= 28.51  on 4 df,   p=1e-05
+Wald test            = 28.6  on 4 df,   p=9e-06
+Score (logrank) test = 28.8  on 4 df,   p=9e-06
+

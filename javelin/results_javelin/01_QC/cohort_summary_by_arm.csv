@@ -1,0 +1,4 @@
+"arm","n","PFS_events","censored","median_PFS_months","median_age","pct_male","pct_PDL1_pos"
+"Sunitinib",372,201,171,8.377823409,61,78.2,72.8
+"Avelumab_Axitinib",354,157,197,12.45174538,62.5,72.6,69.2
+"Total",726,358,368,NA,61,75.5,71.1
